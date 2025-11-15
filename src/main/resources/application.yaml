@@ -1,0 +1,11 @@
+ktor:
+    application:
+        modules:
+            - com.app.ApplicationKt.module
+    deployment:
+        port: 8080
+
+    database:
+        url: "jdbc:postgresql://aws-1-ap-south-1.pooler.supabase.com:6543/postgres?sslmode=require"
+        user: "postgres.xffhdddofxojqqqxwrhl"
+        password: "lgxH58RkqjCFtWim"
